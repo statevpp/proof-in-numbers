@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "pillar": "global_data_story",
-    "country": "BG",
-    "indicator_code": "SP.DYN.LE00.IN"
-  },
-  {
-    "date": "2026-10-28",
-    "pillar": "global_viral",
-    "country": "CN",
-    "indicator_code": "SH.XPD.OOPC.CH.ZS"
-  },
-  {
-    "date": "2026-10-28",
-    "pillar": "real_estate_global",
-    "country": "LT",
-    "indicator_code": "TOTAL"
-  },
-  {
-    "date": "2026-10-28",
-    "pillar": "real_estate_sofia",
-    "country": "BG",
-    "indicator_code": "DW_EXST"
-  },
-  {
     "date": "2026-10-29",
     "pillar": "global_data_story",
     "country": "FR",
@@ -715,6 +691,30 @@
   },
   {
     "date": "2026-11-29",
+    "pillar": "real_estate_sofia",
+    "country": "BG",
+    "indicator_code": "DW_EXST"
+  },
+  {
+    "date": "2026-11-30",
+    "pillar": "global_data_story",
+    "country": "MX",
+    "indicator_code": "annual-working-hours-per-worker"
+  },
+  {
+    "date": "2026-11-30",
+    "pillar": "global_viral",
+    "country": "PL",
+    "indicator_code": "SL.UEM.TOTL.ZS"
+  },
+  {
+    "date": "2026-11-30",
+    "pillar": "real_estate_global",
+    "country": "IT",
+    "indicator_code": "DW_EXST"
+  },
+  {
+    "date": "2026-11-30",
     "pillar": "real_estate_sofia",
     "country": "BG",
     "indicator_code": "DW_EXST"
