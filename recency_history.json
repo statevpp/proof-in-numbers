@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "pillar": "global_data_story",
-    "country": "FR",
-    "indicator_code": "annual-working-hours-per-worker"
-  },
-  {
-    "date": "2026-10-29",
-    "pillar": "global_viral",
-    "country": "DE",
-    "indicator_code": "GC.TAX.TOTL.GD.ZS"
-  },
-  {
-    "date": "2026-10-29",
-    "pillar": "real_estate_global",
-    "country": "IS",
-    "indicator_code": "TOTAL"
-  },
-  {
-    "date": "2026-10-29",
-    "pillar": "real_estate_sofia",
-    "country": "BG",
-    "indicator_code": "DW_EXST"
-  },
-  {
     "date": "2026-10-30",
     "pillar": "global_data_story",
     "country": "SA",
@@ -715,6 +691,30 @@
   },
   {
     "date": "2026-11-30",
+    "pillar": "real_estate_sofia",
+    "country": "BG",
+    "indicator_code": "DW_EXST"
+  },
+  {
+    "date": "2026-12-02",
+    "pillar": "global_data_story",
+    "country": "JP",
+    "indicator_code": "annual-working-hours-per-worker"
+  },
+  {
+    "date": "2026-12-02",
+    "pillar": "global_viral",
+    "country": "IN",
+    "indicator_code": "SH.XPD.OOPC.CH.ZS"
+  },
+  {
+    "date": "2026-12-02",
+    "pillar": "real_estate_global",
+    "country": "IS",
+    "indicator_code": "DW_EXST"
+  },
+  {
+    "date": "2026-12-02",
     "pillar": "real_estate_sofia",
     "country": "BG",
     "indicator_code": "DW_EXST"
