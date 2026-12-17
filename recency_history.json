@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "pillar": "global_data_story",
-    "country": "JP",
-    "indicator_code": "SP.DYN.LE00.IN"
-  },
-  {
-    "date": "2026-11-12",
-    "pillar": "global_viral",
-    "country": "SA",
-    "indicator_code": "GC.TAX.TOTL.GD.ZS"
-  },
-  {
-    "date": "2026-11-12",
-    "pillar": "real_estate_global",
-    "country": "SI",
-    "indicator_code": "DW_NEW"
-  },
-  {
-    "date": "2026-11-12",
-    "pillar": "real_estate_sofia",
-    "country": "BG",
-    "indicator_code": "TOTAL"
-  },
-  {
     "date": "2026-11-13",
     "pillar": "global_data_story",
     "country": "SA",
@@ -715,6 +691,30 @@
   },
   {
     "date": "2026-12-16",
+    "pillar": "real_estate_sofia",
+    "country": "BG",
+    "indicator_code": "DW_EXST"
+  },
+  {
+    "date": "2026-12-17",
+    "pillar": "global_data_story",
+    "country": "BG",
+    "indicator_code": "happiness-cantril-ladder"
+  },
+  {
+    "date": "2026-12-17",
+    "pillar": "global_viral",
+    "country": "AU",
+    "indicator_code": "GC.TAX.TOTL.GD.ZS"
+  },
+  {
+    "date": "2026-12-17",
+    "pillar": "real_estate_global",
+    "country": "LT",
+    "indicator_code": "DW_NEW"
+  },
+  {
+    "date": "2026-12-17",
     "pillar": "real_estate_sofia",
     "country": "BG",
     "indicator_code": "DW_EXST"
