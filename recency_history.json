@@ -697,6 +697,18 @@
   },
   {
     "date": "2026-12-18",
+    "pillar": "global_data_story",
+    "country": "DE",
+    "indicator_code": "SP.DYN.LE00.IN"
+  },
+  {
+    "date": "2026-12-18",
+    "pillar": "global_viral",
+    "country": "US",
+    "indicator_code": "FP.CPI.TOTL.ZG"
+  },
+  {
+    "date": "2026-12-18",
     "pillar": "real_estate_global",
     "country": "ES",
     "indicator_code": "TOTAL"
